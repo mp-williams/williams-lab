@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="hero-wordmark-svg" viewBox="0 0 740 295" width="740" height="295" role="img" aria-label="Williams Archaeogenetics Lab — Walla Walla University">
+  <style>
+    .wwu-serif {
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, "Times New Roman", serif;
+    }
+  </style>
+  <g id="wm-master-group" transform="translate(87.7, 0)">
+    <text id="wm-W" x="0.3" y="156" class="wwu-serif" font-size="134" font-weight="400" fill="#141414">W</text>
+
+    <!-- FIRST 'I' — FLUTED ROMAN / IONIC COLUMN -->
+    <g id="wm-col1" transform="translate(135.9, 50)">
+      <rect x="2" y="0" width="32" height="4.5" rx="1" fill="#141414"/>
+      <rect x="5" y="5" width="26" height="3.8" fill="#47511d"/>
+      <circle cx="6.5" cy="10.8" r="5.8" fill="#f3f5ef" stroke="#141414" stroke-width="2.4"/>
+      <circle cx="6.5" cy="10.8" r="2" fill="#47511d"/>
+      <circle cx="29.5" cy="10.8" r="5.8" fill="#f3f5ef" stroke="#141414" stroke-width="2.4"/>
+      <circle cx="29.5" cy="10.8" r="2" fill="#47511d"/>
+      <line x1="11" y1="10" x2="25" y2="10" stroke="#141414" stroke-width="2.2"/>
+      <path d="M10.5 16.5 L25.5 16.5 L27 95 L9 95 Z" fill="#141414"/>
+      <line x1="14" y1="19.5" x2="13.5" y2="92" stroke="#eef0e9" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="18" y1="19.5" x2="18" y2="92" stroke="#eef0e9" stroke-width="1.7" stroke-linecap="round"/>
+      <line x1="22" y1="19.5" x2="22.5" y2="92" stroke="#eef0e9" stroke-width="1.6" stroke-linecap="round"/>
+      <rect x="5" y="95" width="26" height="4.2" rx="1.8" fill="#47511d"/>
+      <rect x="2" y="100" width="32" height="6" rx="1" fill="#141414"/>
+    </g>
+
+    <!-- 'LL' — DNA DOUBLE HELIX -->
+    <g id="wm-helix" transform="translate(167.7, 14)">
+      <line x1="15" y1="15" x2="69" y2="15" stroke="#47511d" stroke-width="6.5" stroke-linecap="round"/>
+      <line x1="17" y1="66" x2="67" y2="66" stroke="#141414" stroke-width="7" stroke-linecap="round"/>
+      <line x1="12" y1="88" x2="72" y2="88" stroke="#47511d" stroke-width="7.5" stroke-linecap="round"/>
+      <line x1="17" y1="110" x2="67" y2="110" stroke="#141414" stroke-width="7" stroke-linecap="round"/>
+      <line x1="15" y1="161" x2="69" y2="161" stroke="#47511d" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M9 2 C9 36, 75 40, 75 88 C75 136, 9 140, 9 174" fill="none" stroke="#141414" stroke-width="11.5"/>
+      <path d="M75 2 C75 36, 9 40, 9 88 C9 136, 75 140, 75 174" fill="none" stroke="#141414" stroke-width="11.5"/>
+      <path d="M9 2 C9 36, 75 40, 75 88" fill="none" stroke="#eef0e9" stroke-width="15"/>
+      <path d="M9 2 C9 36, 75 40, 75 88" fill="none" stroke="#47511d" stroke-width="10.5"/>
+      <path d="M75 88 C75 136, 9 140, 9 174" fill="none" stroke="#eef0e9" stroke-width="15"/>
+      <path d="M75 88 C75 136, 9 140, 9 174" fill="none" stroke="#47511d" stroke-width="10.5"/>
+    </g>
+
+    <!-- SECOND 'I' — FLUTED ROMAN / IONIC COLUMN -->
+    <g id="wm-col2" transform="translate(247.5, 50)">
+      <rect x="2" y="0" width="32" height="4.5" rx="1" fill="#141414"/>
+      <rect x="5" y="5" width="26" height="3.8" fill="#47511d"/>
+      <circle cx="6.5" cy="10.8" r="5.8" fill="#f3f5ef" stroke="#141414" stroke-width="2.4"/>
+      <circle cx="6.5" cy="10.8" r="2" fill="#47511d"/>
+      <circle cx="29.5" cy="10.8" r="5.8" fill="#f3f5ef" stroke="#141414" stroke-width="2.4"/>
+      <circle cx="29.5" cy="10.8" r="2" fill="#47511d"/>
+      <line x1="11" y1="10" x2="25" y2="10" stroke="#141414" stroke-width="2.2"/>
+      <path d="M10.5 16.5 L25.5 16.5 L27 95 L9 95 Z" fill="#141414"/>
+      <line x1="14" y1="19.5" x2="13.5" y2="92" stroke="#eef0e9" stroke-width="1.6" stroke-linecap="round"/>
+      <line x1="18" y1="19.5" x2="18" y2="92" stroke="#eef0e9" stroke-width="1.7" stroke-linecap="round"/>
+      <line x1="22" y1="19.5" x2="22.5" y2="92" stroke="#eef0e9" stroke-width="1.6" stroke-linecap="round"/>
+      <rect x="5" y="95" width="26" height="4.2" rx="1.8" fill="#47511d"/>
+      <rect x="2" y="100" width="32" height="6" rx="1" fill="#141414"/>
+    </g>
+
+    <!-- A, M, S -->
+    <text id="wm-A" x="288.4" y="156" class="wwu-serif" font-size="134" font-weight="400" fill="#141414">A</text>
+    <text id="wm-M" x="381.7" y="156" class="wwu-serif" font-size="134" font-weight="400" fill="#141414">M</text>
+    <text id="wm-S" x="491.9" y="156" class="wwu-serif" font-size="134" font-weight="400" fill="#141414">S</text>
+
+    <!-- ARCHAEOGENETICS -->
+    <text id="wm-sub" x="297.1" y="191" class="wwu-serif" font-size="20.5" font-weight="600" fill="#47511d" letter-spacing="2.6">ARCHAEOGENETICS</text>
+
+    <!-- Walla Walla University Lockup (Bottom Left) -->
+    <g id="wm-wwu" transform="translate(-0.5, 200)">
+      <g transform="translate(0, 26)" stroke="#47511d" fill="none">
+        <line x1="36" y1="-6" x2="36" y2="54" stroke-width="1.5"/>
+        <path d="M6 6 L36 6 M8 12 L36 12" stroke-width="1.6"/>
+        <circle cx="16" cy="25" r="11.5" stroke-width="2"/>
+        <circle cx="16" cy="25" r="6" stroke-width="1.6"/>
+        <circle cx="16" cy="25" r="2.2" fill="#47511d"/>
+        <path d="M27.5 23 L36 21 M25.5 32 L36 30 M16 36.5 L16 52" stroke-width="1.6"/>
+      </g>
+      <text x="12" y="23" class="wwu-serif" font-size="35" fill="#47511d">Walla Walla</text>
+      <text x="46" y="60" class="wwu-serif" font-size="35" fill="#47511d">University</text>
+    </g>
+
+    <!-- L - A - B (Equalized letter spacing) -->
+    <text id="wm-L2" x="318.5" y="280" class="wwu-serif" font-size="106" font-weight="400" fill="#141414">L</text>
+    <text id="wm-A2" x="386.8" y="280" class="wwu-serif" font-size="106" font-weight="400" fill="#141414">A</text>
+    <text id="wm-B2" x="456.4" y="280" class="wwu-serif" font-size="106" font-weight="400" fill="#141414">B</text>
+  </g>
+</svg>
